@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "proposal-writer",
+  "description": "Draft a client/business proposal, quote, or pitch — problem, scope, deliverables, timeline, price, assumptions, and a clear call to action",
+  "author": {
+    "name": "jachana"
+  },
+  "repository": "https://github.com/jachana/skill-proposal-writer",
+  "license": "MIT"
+}
